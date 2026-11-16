@@ -22,8 +22,8 @@ An Android audio metadata editor with an iOS-inspired interface.
 
 > **플레이어 개발 버전 안내:** 위 v1.0.0 릴리스 APK는 기존 편집기 버전입니다. 새 플레이어는 [PR #1](https://github.com/homesweetlove/Music_Magic-/pull/1)의 `feat/fluid-music-player` 브랜치에 있으며, 빌드 검증 후 새 APK로 배포해야 합니다.
 
-**비공개 저장소: 접근 권한이 있는 GitHub 계정으로 로그인해야 다운로드할 수 있습니다.**<br />
-**Private repository: sign in to GitHub with an account that has repository access to download.**
+**공개 저장소:** 소스 코드와 공개 릴리스 파일은 GitHub 로그인 없이 확인하고 다운로드할 수 있습니다.<br />
+**Public repository:** Source code and public release assets are available without GitHub sign-in.
 
 Android 10+ · API 29+ · Debug-signed preview · Google Play 배포 없음 / No Play Store release
 
